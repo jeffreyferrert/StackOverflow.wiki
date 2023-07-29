@@ -2,7 +2,7 @@
 # StackOverflow Design Documents
 ***
 
-[StackOverflow](https://stackoverflow-fae5.onrender.com)
+[Project Link](https://stackoverflow-fae5.onrender.com)
 * [Feature List](https://github.com/jeffreyferrert/StackOverflow/wiki/Feature-List)
 * [Schema](https://github.com/jeffreyferrert/StackOverflow/wiki/Schema)
 * [Sample State](https://github.com/jeffreyferrert/StackOverflow/wiki/Sample-State)
